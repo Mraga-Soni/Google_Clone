@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    font-family: Roboto, Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* ---------------- Header ---------------- */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 7vh;
+    padding: 10px 25px;
+}
+
+.navleft {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.navleft a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.navleft a:hover {
+    text-decoration: underline;
+}
+
+.navright {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navright p {
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.navright p:hover {
+    text-decoration: underline;
+}
+
+.navright img {
+    padding: 2px;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.navright button {
+    padding: 12px 18px;
+    font-size: 14px;
+    border-radius: 20px;
+    border: none;
+    background-color: #0b57d0;
+    color: rgb(255, 254, 254);
+    cursor: pointer;
+}
+
+.navright button:hover {
+    box-shadow: 1px 1px 5px #727171cc;
+}
+
+.navright img:hover {
+    background-color: #ababab80;
+    border-radius: 50%;
+}
+
+/* ---------------- Body ---------------- */
+.body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-start;           
+    align-items:center;               
+    padding-top: 6vh;
+    
+}
+
+.logo {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.logo img {
+    height: 92px;
+}
+
+.search {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    margin-top: px;
+    height: 26vh;
+}
+
+.searchbar {
+    width: 52vw;
+    height: 44px;
+    border: 1px solid rgba(149, 148, 148, 0.38);
+    border-radius: 40px;
+    display: flex;
+    align-items:center;
+    padding: 0 12px;
+    box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.08);
+    justify-content: space-between;
+}
+
+.searchbar:hover {
+    box-shadow: -1px 0px 9px 0px rgba(0, 0, 0, 0.21);
+}
+
+.search-icon {
+    height: 20px;
+}
+
+#search {
+    border: none;
+    padding: 0 8px;
+    font-size: 18px;
+    width: 30vw;
+    outline: none;
+}
+
+.mic,
+.img-search {
+    height: 24px;
+    padding: 0 8px;
+}
+
+/* AI Mode */
+.ai-bg {
+    height: 32px;
+    width: 95px;
+    border: 1px solid #dadce0; 
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(245, 244, 244);
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+}
+
+.ai-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.ai-container p {
+    font-size: 13px;             
+    margin-left: 5px;
+    color: #202124;
+}
+
+.ai-bg img {
+    height: 18px;
+}
+
+.ai-bg p {
+    font-size: 14px;
+    color: #1f1f1f;
+}
+
+.ai-bg:hover {
+    background: linear-gradient(rgb(245, 244, 244), rgb(245, 244, 244)) padding-box, /* Background color */
+                linear-gradient(to right, #4285F4, #34A853, #FBBC05, #EA4335) border-box; /* Gradient border */
+    border-radius: 20px; /* Apply border-radius here */
+    border: 3px solid transparent; /* Essential for showing the background-clip border */
+}
+
+/* Buttons */
+.belowtext {
+    display: flex;
+    gap: 2rem;
+}
+
+.googlesearch,
+.feelinglucky {
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid #f8f9fa;;
+    font-size: 14px;
+    color: rgb(60, 59, 59);
+    cursor: pointer;
+    background-color: #f8f8f8;
+}
+
+.googlesearch:hover,
+.feelinglucky:hover {
+    border: 1px solid #dadce0;
+    box-shadow: 0 1px 1px rgba(0,0,0,.1);
+    background: #f8f9fa;
+}
+
+/* gemini and Languages */
+.lang, .gemini {
+    display: flex;
+    justify-content: center;
+    height: auto;
+}
+
+.lang-list, .gemini-link {
+    font-size: 13px;
+    color: #474747;
+}
+
+.lang-list a, .gemini-link a {
+    margin: 0;
+    color: #1a0dab;
+    text-decoration: none;
+}
+
+.lang-list a:hover,
+.gemini-link a:hover {
+    text-decoration: underline;
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+    background-color: #f2f2f2;
+    font-size: 14px;
+}
+
+.india {
+    padding: 15px 30px;
+    border-bottom: 1px solid rgba(171, 170, 170, 0.5);
+    color: #313131;
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    color: #313131;
+}
+
+.btm-left,
+.btm-right {
+    display: flex;
+    gap: 1.8rem;
+}
+
+.btm-left a,
+.btm-right a {
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+}
+
+.btm-left a:hover,
+.btm-right a:hover {
+    text-decoration: underline;
+}
